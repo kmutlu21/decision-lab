@@ -283,8 +283,3 @@ The DNS script references /etc/decision-lab/duckdns-token rather than storing a 
 
 For a code deployment, preserve server-local configuration, fast-forward the reviewed branch and rebuild api. To pause the whole website, stop the EC2 instance through its console; do not delete the database volume. Hosting-credit and billing terms are outside this code guide. See [deploy/README.md](../deploy/README.md) for the established operations notes.
 
-## 14. What to say in an interview
-
-“I turned a behavioral research model into a deployed historical inference application. I imported validated records into PostgreSQL, rebuilt the original sequence features from SQL-selected prefixes, preserved saved held-out assignments, verified output parity and served the model through FastAPI on AWS using Docker. The replay lets viewers inspect information-sharing conditions and matched next-action predictions. CI checks container/API integration with synthetic data. The project demonstrates deployment and reproducibility; it does not yet provide a validated decision-support policy or automated retraining.”
-
-For the separate 311 project, reusable lessons are batch ingestion, SQL data contracts, baseline comparisons, API packaging, CI and cloud operation. Its changing outcomes and operational forecasts will require a new data/model evaluation design, not reuse of this game's fold map.
